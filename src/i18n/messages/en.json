@@ -1,0 +1,348 @@
+{
+  "common": {
+    "appName": "RentTech",
+    "tagline": "Premium Device Rental",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "search": "Search",
+    "submit": "Submit",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "viewAll": "View All",
+    "learnMore": "Learn More",
+    "contactUs": "Contact Us",
+    "faq": "FAQ",
+    "support": "Support",
+    "language": "Language",
+    "currency": "¥",
+    "taxIncluded": "Tax included"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "categories": "Categories",
+    "howItWorks": "How It Works",
+    "pricing": "Pricing",
+    "corporate": "Business",
+    "blog": "Blog",
+    "login": "Login",
+    "register": "Sign Up",
+    "logout": "Logout",
+    "myAccount": "My Account",
+    "myRentals": "My Rentals",
+    "wishlist": "Wishlist",
+    "cart": "Cart",
+    "searchPlaceholder": "Search products, categories..."
+  },
+  "hero": {
+    "title": "Rent the",
+    "titleHighlight": "Latest Devices",
+    "subtitle": "Rent iPhones, MacBooks, iPads and more.<br>Pay only for the time you need.",
+    "searchPlaceholder": "Search for products",
+    "cta": "Rent Now",
+    "trust": "100,000+ users trust us"
+  },
+  "home": {
+    "featuredProducts": "Featured Products",
+    "categories": "Categories",
+    "howItWorks": "How It Works",
+    "step1": {
+      "title": "Choose a Device",
+      "description": "Select from our wide range of premium devices"
+    },
+    "step2": {
+      "title": "Pick Your Duration",
+      "description": "Daily, weekly, or monthly - you decide"
+    },
+    "step3": {
+      "title": "Delivery & Pickup",
+      "description": "Same-day delivery available nationwide"
+    },
+    "step4": {
+      "title": "Return or Upgrade",
+      "description": "Switch to the latest model anytime"
+    },
+    "trustBadges": {
+      "title": "Trust & Safety",
+      "secure": "Secure Payments",
+      "insurance": "Insurance Included",
+      "support": "24/7 Support",
+      "warranty": "Manufacturer Warranty"
+    },
+    "subscription": {
+      "title": "Subscription Plans",
+      "subtitle": "Lower monthly payments with unlimited device swapping",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "popular": "Most Popular",
+      "features": {
+        "unlimited": "Unlimited Swaps",
+        "upgrade": "Upgrade to Latest",
+        "priority": "Priority Delivery",
+        "support": "Priority Support"
+      }
+    },
+    "stats": {
+      "users": "Users",
+      "devices": "Devices",
+      "rentals": "Rentals",
+      "rating": "Satisfaction"
+    },
+    "cta": {
+      "title": "For Businesses",
+      "subtitle": "Volume discounts, invoice billing, corporate accounts",
+      "button": "Contact Sales"
+    }
+  },
+  "products": {
+    "filter": {
+      "category": "Category",
+      "brand": "Brand",
+      "priceRange": "Price Range",
+      "availability": "Availability",
+      "sortBy": "Sort by",
+      "sortOptions": {
+        "popular": "Most Popular",
+        "newest": "Newest",
+        "priceLow": "Price: Low to High",
+        "priceHigh": "Price: High to Low",
+        "rating": "Highest Rated"
+      }
+    },
+    "availability": {
+      "available": "In Stock",
+      "limited": "Limited Availability",
+      "outOfStock": "Out of Stock",
+      "preOrder": "Pre-order"
+    },
+    "rental": {
+      "daily": "Daily",
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "perDay": "/day",
+      "perWeek": "/week",
+      "perMonth": "/month",
+      "deposit": "Deposit"
+    },
+    "actions": {
+      "addToCart": "Add to Cart",
+      "addToWishlist": "Add to Wishlist",
+      "compare": "Compare",
+      "quickView": "Quick View"
+    }
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty",
+    "items": "items",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "total": "Total",
+    "checkout": "Proceed to Checkout",
+    "continueShopping": "Continue Shopping",
+    "remove": "Remove"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "steps": {
+      "cart": "Cart",
+      "delivery": "Delivery",
+      "payment": "Payment",
+      "confirm": "Confirm"
+    },
+    "delivery": {
+      "title": "Delivery Address",
+      "selectAddress": "Select Address",
+      "newAddress": "Add New Address",
+      "deliveryDate": "Delivery Date",
+      "timeSlot": "Time Slot",
+      "notes": "Notes"
+    },
+    "payment": {
+      "title": "Payment Method",
+      "creditCard": "Credit Card",
+      "paypay": "PayPay",
+      "applePay": "Apple Pay",
+      "googlePay": "Google Pay",
+      "bankTransfer": "Bank Transfer",
+      "corporate": "Corporate Invoice"
+    },
+    "insurance": {
+      "title": "Damage Insurance (Optional)",
+      "description": "Cover repairs and replacements for accidental damage",
+      "price": "per day"
+    },
+    "coupon": {
+      "title": "Apply Coupon",
+      "placeholder": "Enter coupon code",
+      "apply": "Apply",
+      "applied": "Applied"
+    },
+    "summary": {
+      "subtotal": "Subtotal",
+      "insurance": "Insurance",
+      "deliveryFee": "Delivery Fee",
+      "discount": "Discount",
+      "tax": "Tax",
+      "total": "Total",
+      "deposit": "Deposit (Refundable)"
+    }
+  },
+  "account": {
+    "title": "My Account",
+    "profile": {
+      "title": "Profile",
+      "name": "Full Name",
+      "email": "Email",
+      "phone": "Phone",
+      "password": "Password"
+    },
+    "addresses": {
+      "title": "Addresses",
+      "add": "Add Address",
+      "edit": "Edit",
+      "default": "Default"
+    },
+    "orders": {
+      "title": "Order History",
+      "noOrders": "No orders yet",
+      "status": {
+        "pending": "Pending",
+        "confirmed": "Confirmed",
+        "shipped": "Shipped",
+        "delivered": "Delivered",
+        "returned": "Returned",
+        "completed": "Completed",
+        "cancelled": "Cancelled"
+      }
+    },
+    "rentals": {
+      "title": "My Rentals",
+      "active": "Active Rentals",
+      "history": "Rental History",
+      "extend": "Extend",
+      "return": "Request Return"
+    },
+    "payments": {
+      "title": "Payment History",
+      "download": "Download Invoice"
+    },
+    "wishlist": {
+      "title": "Wishlist",
+      "empty": "Your wishlist is empty"
+    },
+    "settings": {
+      "title": "Settings",
+      "language": "Language",
+      "notifications": "Notifications",
+      "delete": "Delete Account"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Login",
+      "email": "Email",
+      "password": "Password",
+      "remember": "Remember me",
+      "forgot": "Forgot password?",
+      "submit": "Login",
+      "noAccount": "Don't have an account?",
+      "register": "Sign Up"
+    },
+    "register": {
+      "title": "Sign Up",
+      "name": "Full Name",
+      "nameKana": "Name (Katakana)",
+      "email": "Email",
+      "phone": "Phone",
+      "password": "Password",
+      "confirm": "Confirm Password",
+      "submit": "Create Account",
+      "hasAccount": "Already have an account?",
+      "login": "Login"
+    },
+    "verify": {
+      "title": "Verify Email",
+      "subtitle": "We've sent a verification email to your inbox",
+      "resend": "Resend Email",
+      "change": "Change Email"
+    },
+    "reset": {
+      "title": "Reset Password",
+      "email": "Email",
+      "submit": "Send Reset Link",
+      "success": "Password reset email sent"
+    }
+  },
+  "admin": {
+    "dashboard": {
+      "title": "Dashboard",
+      "revenue": "Revenue",
+      "orders": "Orders",
+      "users": "Users",
+      "products": "Products"
+    },
+    "products": {
+      "title": "Products",
+      "add": "Add Product",
+      "edit": "Edit",
+      "delete": "Delete",
+      "stock": "Stock Management"
+    },
+    "orders": {
+      "title": "Orders",
+      "status": "Update Status",
+      "tracking": "Add Tracking"
+    },
+    "users": {
+      "title": "Users",
+      "role": "Manage Roles",
+      "corporate": "Corporate Accounts"
+    },
+    "analytics": {
+      "title": "Analytics",
+      "sales": "Sales Trend",
+      "popular": "Popular Products",
+      "demographics": "User Demographics"
+    },
+    "cms": {
+      "title": "Content",
+      "blog": "Blog Posts",
+      "pages": "Pages",
+      "banners": "Banners"
+    }
+  },
+  "errors": {
+    "required": "This field is required",
+    "invalidEmail": "Please enter a valid email",
+    "passwordTooShort": "Password must be at least 8 characters",
+    "passwordMismatch": "Passwords do not match",
+    "networkError": "Network error occurred",
+    "serverError": "Server error occurred",
+    "notFound": "Page not found",
+    "unauthorized": "Please login to continue",
+    "forbidden": "Access denied"
+  },
+  "footer": {
+    "about": "About",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "contact": "Contact",
+    "blog": "Blog",
+    "faq": "FAQ",
+    "shipping": "Shipping",
+    "returns": "Returns",
+    "support": "Support",
+    "line": "Follow on LINE",
+    "facebook": "Facebook",
+    "twitter": "Twitter",
+    "instagram": "Instagram",
+    "copyright": "© 2024 RentTech Inc. All rights reserved."
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "common": {
+    "appName": "RentTech",
+    "tagline": "プレミアムデバイスレンタル",
+    "loading": "読み込み中...",
+    "save": "保存",
+    "cancel": "キャンセル",
+    "confirm": "確認",
+    "delete": "削除",
+    "edit": "編集",
+    "view": "表示",
+    "search": "検索",
+    "submit": "送信",
+    "back": "戻る",
+    "next": "次へ",
+    "previous": "前へ",
+    "viewAll": "すべて見る",
+    "learnMore": "詳しく見る",
+    "contactUs": "お問い合わせ",
+    "faq": "よくある質問",
+    "support": "サポート",
+    "language": "言語",
+    "currency": "円",
+    "taxIncluded": "税込"
+  },
+  "nav": {
+    "home": "ホーム",
+    "products": "製品",
+    "categories": "カテゴリー",
+    "howItWorks": "租用流程",
+    "pricing": "料金",
+    "corporate": "法人概要",
+    "blog": "ブログ",
+    "login": "ログイン",
+    "register": "新規登録",
+    "logout": "ログアウト",
+    "myAccount": "マイアカウント",
+    "myRentals": "マイレンタル",
+    "wishlist": "ウィッシュリスト",
+    "cart": "カート",
+    "searchPlaceholder": "製品名、カテゴリーで検索..."
+  },
+  "hero": {
+    "title": "最新デバイスを",
+    "titleHighlight": "レンタル",
+    "subtitle": " anúnbit-iPhone、MacBook、iPadなど、<\/br>最新デバイスを必要な期間だけバーチャル所有",
+    "searchPlaceholder": "製品名で検索",
+    "cta": "今すぐ借りる",
+    "trust": "累計 利用者数 100,000人突破"
+  },
+  "home": {
+    "featuredProducts": "注目製品",
+    "categories": "カテゴリー",
+    "howItWorks": "租用流程",
+    "step1": {
+      "title": "製品を選択",
+      "description": "食べたい製品、カテゴリーから選択"
+    },
+    "step2": {
+      "title": "期間を選択",
+      "description": "日割りで自由に設定"
+    },
+    "step3": {
+      "title": "配送・回収",
+      "description": "最短即日で全国配送"
+    },
+    "step4": {
+      "title": "返却・アップグレード",
+      "description": "新しいモデルへ乗り換え可能"
+    },
+    "trustBadges": {
+      "title": "信頼と安全",
+      "secure": "安全な決済",
+      "insurance": "保険込み",
+      "support": "24時間サポート",
+      "warranty": "メーカー保証"
+    },
+    "subscription": {
+      "title": "サブスクリプションプラン",
+      "subtitle": "月額料金を低く抑え、最新のデバイスを使い続ける",
+      "monthly": "月額",
+      "yearly": "年額",
+      "popular": "人気No.1",
+      "features": {
+        "unlimited": "製品交換 無制限",
+        "upgrade": "最新モデルへアップグレード",
+        "priority": "優先配送",
+        "support": "優先サポート"
+      }
+    },
+    "stats": {
+      "users": "ユーザー数",
+      "devices": "取扱い製品数",
+      "rentals": "レンタル件数",
+      "rating": "満足度"
+    },
+    "cta": {
+      "title": "法人・企業の方へ",
+      "subtitle": "大量導入割引、請求書払い、ボリュームディスカウント",
+      "button": "法人向けお問い合わせ"
+    }
+  },
+  "products": {
+    "filter": {
+      "category": "カテゴリー",
+      "brand": "ブランド",
+      "priceRange": "価格帯",
+      "availability": "在庫状況",
+      "sortBy": "並び替え",
+      "sortOptions": {
+        "popular": "人気順",
+        "newest": "新着順",
+        "priceLow": "価格: 安い順",
+        "priceHigh": "価格: 高い順",
+        "rating": "評価順"
+      }
+    },
+    "availability": {
+      "available": "在庫あり",
+      "limited": "残りわずか",
+      "outOfStock": "在庫切れ",
+      "preOrder": "予約注文"
+    },
+    "rental": {
+      "daily": "デイリー",
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "perDay": "日",
+      "perWeek": "週",
+      "perMonth": "月",
+      "deposit": "保証金"
+    },
+    "actions": {
+      "addToCart": "カートに追加",
+      "addToWishlist": "お気に入りに追加",
+      "compare": "比較する",
+      "quickView": "クイックビュー"
+    }
+  },
+  "cart": {
+    "title": "カート",
+    "empty": "カートは空です",
+    "items": "アイテム",
+    "subtotal": "小計",
+    "tax": "消費税",
+    "total": "合計",
+    "checkout": "購入手続きへ",
+    "continueShopping": "買い物を続ける",
+    "remove": "削除"
+  },
+  "checkout": {
+    "title": "購入手続き",
+    "steps": {
+      "cart": "カート",
+      "delivery": "配送",
+      "payment": "支払い",
+      "confirm": "確認"
+    },
+    "delivery": {
+      "title": "配送先",
+      "selectAddress": "配送先を選択",
+      "newAddress": "新しい配送先を追加",
+      "deliveryDate": "配送希望日",
+      "timeSlot": "配送時間",
+      "notes": "備考"
+    },
+    "payment": {
+      "title": "お支払い方法",
+      "creditCard": "クレジットカード",
+      "paypay": "PayPay",
+      "applePay": "Apple Pay",
+      "googlePay": "Google Pay",
+      "bankTransfer": "銀行振込",
+      "corporate": "法人請求書"
+    },
+    "insurance": {
+      "title": "損傷保険（オプション）",
+      "description": "故障・破損时的时的时的时的时的时的时的时的时的时的时的时的时的",
+      "price": "一日あたり"
+    },
+    "coupon": {
+      "title": "クーポンを使用する",
+      "placeholder": "クーポンコードを入力",
+      "apply": "適用",
+      "applied": "適用済み"
+    },
+    "summary": {
+      "subtotal": "小計",
+      "insurance": "損傷保険",
+      "deliveryFee": "配送料",
+      "discount": "割引",
+      "tax": "消費税",
+      "total": "合計",
+      "deposit": "保証金（返却時返金）"
+    }
+  },
+  "account": {
+    "title": "マイアカウント",
+    "profile": {
+      "title": "プロフィール",
+      "name": "氏名",
+      "email": "メールアドレス",
+      "phone": "電話番号",
+      "password": "パスワード"
+    },
+    "addresses": {
+      "title": "配送先住所",
+      "add": "住所を追加",
+      "edit": "編集",
+      "default": "デフォルト"
+    },
+    "orders": {
+      "title": "注文履歴",
+      "noOrders": "注文履歴はありません",
+      "status": {
+        "pending": "保留中",
+        "confirmed": "確認済み",
+        "shipped": "発送済み",
+        "delivered": "配達完了",
+        "returned": "返却済み",
+        "completed": "完了",
+        "cancelled": "キャンセル"
+      }
+    },
+    "rentals": {
+      "title": "レンタル中",
+      "active": "現在レンタル中",
+      "history": "レンタル履歴",
+      "extend": "延長",
+      "return": "返却申請"
+    },
+    "payments": {
+      "title": "支払い履歴",
+      "download": "領収書ダウンロード"
+    },
+    "wishlist": {
+      "title": "お気に入り",
+      "empty": "お気に入りは空です"
+    },
+    "settings": {
+      "title": "設定",
+      "language": "言語",
+      "notifications": "通知設定",
+      "delete": "アカウント削除"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "ログイン",
+      "email": "メールアドレス",
+      "password": "パスワード",
+      "remember": "ログイン状態を保持",
+      "forgot": "パスワードをお忘れですか？",
+      "submit": "ログイン",
+      "noAccount": "アカウントをお持ちでないですか？",
+      "register": "新規登録"
+    },
+    "register": {
+      "title": "新規登録",
+      "name": "氏名",
+      "nameKana": "氏名（カナ）",
+      "email": "メールアドレス",
+      "phone": "電話番号",
+      "password": "パスワード",
+      "confirm": "パスワード（確認用）",
+      "submit": "新規登録",
+      "hasAccount": " уже есть аккаунт？",
+      "login": "ログイン"
+    },
+    "verify": {
+      "title": "メールアドレス認証",
+      "subtitle": "入力したメールアドレスに認証メールを送信しました",
+      "resend": "再送信",
+      "change": "メールアドレスを変更"
+    },
+    "reset": {
+      "title": "パスワードリセット",
+      "email": "メールアドレス",
+      "submit": "リセットメールを送信",
+      "success": "パスワードリセットメールを送信しました"
+    }
+  },
+  "admin": {
+    "dashboard": {
+      "title": "ダッシュボード",
+      "revenue": "売上",
+      "orders": "注文数",
+      "users": "ユーザー数",
+      "products": "製品数"
+    },
+    "products": {
+      "title": "製品管理",
+      "add": "製品追加",
+      "edit": "編集",
+      "delete": "削除",
+      "stock": "在庫管理"
+    },
+    "orders": {
+      "title": "注文管理",
+      "status": "ステータス変更",
+      "tracking": "追跡番号入力"
+    },
+    "users": {
+      "title": "ユーザー管理",
+      "role": "権限設定",
+      "corporate": "法人認定"
+    },
+    "analytics": {
+      "title": "分析",
+      "sales": "売上推移",
+      "popular": "人気製品",
+      "demographics": "ユーザー属性"
+    },
+    "cms": {
+      "title": "コンテンツ管理",
+      "blog": "ブログ記事",
+      "pages": "固定ページ",
+      "banners": "バナー管理"
+    }
+  },
+  "errors": {
+    "required": "この項目は必須です",
+    "invalidEmail": "有効なメールアドレスを入力してください",
+    "passwordTooShort": "パスワードは8文字以上にしてください",
+    "passwordMismatch": "パスワードが一致しません",
+    "networkError": "通信エラーが発生しました",
+    "serverError": "サーバーエラーが発生しました",
+    "notFound": "ページが見つかりません",
+    "unauthorized": "ログインが必要です",
+    "forbidden": "アクセス権限がありません"
+  },
+  "footer": {
+    "about": "会社概要",
+    "terms": "利用規約",
+    "privacy": "プライバシーポリシー",
+    "contact": "お問い合わせ",
+    "blog": "ブログ",
+    "faq": "よくある質問",
+    "shipping": "配送について",
+    "returns": "返却について",
+    "support": "サポート",
+    "line": "LINEでフォロー",
+    "facebook": "Facebook",
+    "twitter": "Twitter",
+    "instagram": "Instagram",
+    "copyright": "© 2024 RentTech Inc. All rights reserved."
+  }
+}
